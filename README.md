@@ -1,5 +1,8 @@
 # Netflix Content Visualization
 
+## Internship Details
+**Internship ID:** CITS3265
+
 ## Objective
 To analyze and visualize Netflix content using Python.
 
